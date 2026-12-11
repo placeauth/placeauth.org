@@ -125,3 +125,6 @@ main .phrase-heading,
 .phrase-heading span{display:block;text-wrap:balance}
 .research-section .section-intro{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
 @media(max-width:800px){.research-section .section-intro{grid-template-columns:minmax(0,1fr)}}
+
+.section-intro .phrase-heading{container-type:inline-size}
+.section-intro .phrase-heading span{font-size:clamp(1.65rem,8.1cqi,3.2rem)}
