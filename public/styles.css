@@ -106,11 +106,22 @@ section[id]{scroll-margin-top:96px}
 .research-topics div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:1.25rem;padding:.85rem 0;border-bottom:1px solid var(--line)}
 .research-topics dt{font-weight:750}
 .research-topics dd{margin:0;color:var(--muted)}
-.participation-section{padding:clamp(3rem,5vw,4.5rem) 0}
-.participation-section .release-grid{align-items:center}
-.participation-topics{margin:0;padding:0;list-style:none;border-top:1px solid #406359}
-.participation-topics li{padding:.65rem 0;border-bottom:1px solid #406359}
+.participation-section{background:#fff;border-block:1px solid var(--line);padding:clamp(2.75rem,5vw,4rem) 0}
+.participation-layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(2rem,5vw,4rem);align-items:center}
+.participation-layout h2{margin:0;color:var(--navy)}
+.participation-layout p:not(.eyebrow){color:var(--muted);margin:1rem 0 0;max-width:34rem}
+.participation-layout .release-actions{margin-top:1.4rem}
+.participation-topics{margin:0;padding:0;list-style:none;border-top:2px solid var(--sky)}
+.participation-topics li{display:grid;grid-template-columns:.5rem 1fr;gap:.75rem;align-items:baseline;padding:.65rem .2rem;border-bottom:1px solid var(--line);font-weight:650}
+.participation-topics li::before{content:"";width:.35rem;height:.35rem;border-radius:50%;background:var(--blue);align-self:center}
+@media(max-width:800px){.participation-layout{grid-template-columns:minmax(0,1fr);gap:1.6rem}}
 @media(max-width:650px){.research-topics div{grid-template-columns:1fr;gap:.2rem}}
 
 main :is(h1,h2,h3,h4){text-wrap:balance;overflow-wrap:anywhere}
 main section:not(.hero) p{text-wrap:pretty}
+
+main .phrase-heading,
+.research-section .section-intro h2{font-size:clamp(1.85rem,4.6vw,3.2rem);line-height:1.06;letter-spacing:-.045em}
+.phrase-heading span{display:block;text-wrap:balance}
+.research-section .section-intro{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+@media(max-width:800px){.research-section .section-intro{grid-template-columns:minmax(0,1fr)}}
