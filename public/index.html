@@ -142,30 +142,70 @@
         <h2 id="research-heading">Evidence before claims.</h2>
         <p>We develop reproducible research in public, distinguish reference-evaluator experiments from independent implementations, and welcome technical review and contributions.</p>
       </div>
+      <h3 class="research-subhead">Completed research</h3>
       <div class="research-grid">
         <article class="research-card">
-          <span class="research-label">REPRODUCTION · DRAFT REVIEW</span>
-          <h3>Mutation discrimination</h3>
-          <p>A separate reproduction of a bounded experiment compared 72 archived evaluations across four evaluator variants. All fixture outputs matched after documented normalization.</p>
-          <a class="research-link" href="https://github.com/placeauth/spp-conformance-toolkit/pull/2">Review research PR #2 <span aria-hidden="true">↗</span></a>
+          <span class="research-label">PUBLISHED REPRODUCTION</span>
+          <h4>Mutation discrimination</h4>
+          <p>A fresh run of the pinned SPP 0.1 reference evaluator reproduced all 72 archived outcomes after normalization of generated decision IDs and timestamps. Fixture pass counts matched in both runs: baseline 18/18, M01 12/18, M02 17/18, and M03 17/18. The failing fixtures detected the mutations.</p>
+          <a class="research-link" href="https://github.com/placeauth/spp-conformance-toolkit/blob/main/research/mutation-discrimination/REPORT.md">Read the reproduction report <span aria-hidden="true">↗</span></a>
         </article>
         <article class="research-card">
-          <span class="research-label">EVIDENCE ADMISSION · DRAFT REVIEW</span>
-          <h3>Bounded evidence admission</h3>
-          <p>Noah Ellis contributed a separate structural evidence-admission check. The Foundation independently reproduced ten controls and recorded the scope and limitations in draft PR #2.</p>
-          <a class="research-link" href="https://github.com/placeauth/spp-conformance-toolkit/blob/research/mutation-discrimination/research/mutation-discrimination/admission/README.md">Read the verification record <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="research-card">
-          <span class="research-label">NEXT RESEARCH DIRECTION</span>
-          <h3>Independent evaluators</h3>
-          <p>We welcome independently authored implementations of SPP 0.1 and feedback on fixture coverage. Cross-implementation qualification remains future work.</p>
-          <a class="research-link" href="https://github.com/placeauth/spp-conformance-toolkit/issues">Join the technical discussion <span aria-hidden="true">↗</span></a>
+          <span class="research-label">PUBLISHED VERIFICATION</span>
+          <h4>Bounded evidence admission</h4>
+          <p>The Foundation verified a separate structural check for archived evidence. All ten controls matched their expected admission or rejection outcomes in both archive copies. The check covers structure and declared metadata. Artifact authenticity and evaluator agreement are outside its scope.</p>
+          <a class="research-link" href="https://github.com/placeauth/spp-conformance-toolkit/blob/main/research/mutation-discrimination/admission/README.md">Read the admission verification <span aria-hidden="true">↗</span></a>
         </article>
       </div>
-      <p class="research-note">Research results are bounded to the recorded experiments. They are not certification, proof of production readiness, or evidence of independent evaluator agreement.</p>
+      <p class="research-note">Both studies are recorded in <a class="research-link" href="https://github.com/placeauth/spp-conformance-toolkit/pull/2">merged research PR #2</a>. Research results are bounded to the recorded experiments. They are not certification, proof of production readiness, or evidence of independent evaluator agreement.</p>
+
+      <div class="research-directions">
+        <h3 class="research-subhead">Emerging research directions</h3>
+        <p class="research-scope">These proposals outline future work beyond the current experimental implementations. Normative SPP 0.1 remains separate.</p>
+        <dl class="research-topics">
+          <div>
+            <dt>Verifiable Authorization Transitions</dt>
+            <dd>Explore signed decision receipts, runtime enforcement acknowledgments, and independently verifiable evidence of physical compliance.</dd>
+          </div>
+          <div>
+            <dt>Persistent Mission Authorization</dt>
+            <dd>Investigate how autonomous missions can be interrupted, revalidated, and resumed as spatial policies change.</dd>
+          </div>
+          <div>
+            <dt>Planner-Aware Spatial Constraints</dt>
+            <dd>Explore how existing fleet coordination and autonomous planning systems can account for place-defined requirements.</dd>
+          </div>
+          <div>
+            <dt>Independent Implementations</dt>
+            <dd>Encourage independently developed evaluators, portable conformance fixtures, and cross-implementation verification.</dd>
+          </div>
+        </dl>
+      </div>
     </section>
 
     <section class="section shell status-section"><div class="status-head"><div><p class="eyebrow">PROJECT STATUS</p><h2>Open development. Transparent validation.</h2></div><span class="status-pill"><span class="status-dot"></span><span data-config-text="projectStatus">EXPERIMENTAL PREVIEW</span></span></div><div class="status-grid"><div><b>Reference implementation</b><span>Project release <span data-config-text="sppVersion">v0.3.0 Experimental Preview</span></span><em>Available</em></div><div><b>JSON Schemas</b><span>Policy · request · decision</span><em>Available</em></div><div><b>Reference server</b><span>Python + OPA/Rego</span><em>Available</em></div><div><b>ROS 2 integration</b><span>Nav2 integration research</span><em class="planned">Experimental</em></div><div><b>Admission demo</b><span>Clinic A–D scenarios</span><em class="planned">Experimental</em></div></div></section>
+
+    <section class="section section-dark participation-section" aria-labelledby="participation-heading">
+      <div class="shell release-grid">
+        <div>
+          <p class="eyebrow">OPEN RESEARCH PARTICIPATION</p>
+          <h2 id="participation-heading">Help shape the future of authorized autonomy.</h2>
+          <p>PlaceAuth Foundation welcomes researchers, engineers, robotics developers, and open-source contributors to advance spatial policy interoperability through open standards, independent implementation, and reproducible research.</p>
+          <div class="release-actions">
+            <a class="button button-quiet" data-config-href="githubOrganization" href="https://github.com/placeauth">Explore Open Research <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="mailto:standards@placeauth.org">Collaborate With Us <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <ul class="participation-topics">
+          <li>Academic research</li>
+          <li>Independent protocol implementations</li>
+          <li>Robotics integration</li>
+          <li>Security and verification</li>
+          <li>Standards development</li>
+          <li>Experimental validation</li>
+        </ul>
+      </div>
+    </section>
 
     <section id="about" class="section section-soft about">
       <div class="shell about-grid">
